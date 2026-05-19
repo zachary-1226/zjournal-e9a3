@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "zjournal"
+version = "1.0.0"
+description = "A modern personal blog and journaling platform built with Django."
+authors = ["Zachary <contact@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+django = "3.0.7"
+
+[tool.poetry.scripts]
+start = "blog_portal:main"

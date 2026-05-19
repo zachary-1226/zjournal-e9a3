@@ -1,0 +1,11 @@
+{
+  "name": "zjournal",
+  "version": "1.0.0",
+  "description": "A modern personal blog and journaling platform built with Django.",
+  "main": "blog_portal.py",
+  "scripts": {
+    "start": "python blog_portal.py runserver"
+  },
+  "author": "Zachary",
+  "license": "Private"
+}
